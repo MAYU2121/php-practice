@@ -116,8 +116,8 @@ $yamada->attend('PHP');
 
 // Q5 定義済みクラス
 // 問題１
-$now = new DateTime();
-echo $now->format('Y-m-d');
+$date = new DateTime();
+echo $date->modify('-1 months')->format('Y-m-d');
 
 // 問題２
 $now = new DateTime();
