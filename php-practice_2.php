@@ -4,12 +4,12 @@
 function num()
 {
   for ($i = 1; $i <= 100; $i++) {
-    if ($i % 4 == 0) {
-      echo "tic" . "\n";
-    } elseif ($i % 5 == 0) {
-      echo "tac" . "\n";
-    } elseif ($i % 4 == 0 && $i % 5 == 0) {
+    if ($i % 4 == 0 && $i % 5 == 0) {
       echo "tic-tac" . "\n";
+    } elseif ($i % 4 == 0) {
+      echo "tic" . "\n";
+    } elseif  ($i % 5 == 0){
+      echo "tac" . "\n";
     } else {
       echo $i . "\n";
     }
@@ -72,6 +72,7 @@ class Student
   {
     $this->studentId = $id;
     $this->studentName = $name;
+    
   }
 
   public function attend()
@@ -79,16 +80,12 @@ class Student
     echo '授業に出席しました。';
   }
 
-  public function introduce()
-  {
-    echo '学籍番号' . $this->studentId . '番の生徒は' . $this->studentName . 'です。';
-  }
 }
 
 $student = new Student(120, '山田');
 
-$student->attend();
-$student->introduce();
+echo '学籍番号' . $student->studentId . '番の生徒は' . $student->studentName . 'です。';
+
 
 // Q4 オブジェクト-2
 

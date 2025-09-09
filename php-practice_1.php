@@ -19,12 +19,12 @@ echo '現在時刻は、' . $time . 'です';
 
 
 // Q4 条件分岐-1 if文
-$device = '使用OSは、macです。';
+$device = 'mac';
 
-if ($device == '使用OSは、Windowsです') {
-  echo '使用OSは、Windowsです';
+if ($device === 'mac' || $device === 'window') {
+  echo '使用OSは、' . $device . 'です';
 } else {
-  echo ($device == '使用OSは、macです。') ? '使用OSは、macです。' : 'どちらでもありません。';
+  echo 'どちらでもありません。';
 }
 
 // Q5 条件分岐-2 三項演算子
@@ -82,7 +82,6 @@ $city = [
 
 $city['北海道'] = '札幌市';
 $city['兵庫県'] = '神戸市';
-var_dump($city);
 
 $kanto = ['東京都', '神奈川県', '千葉県', '埼玉県', '栃木県', '群馬県', '茨城県'];
 
